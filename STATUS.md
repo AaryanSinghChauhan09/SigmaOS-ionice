@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-ionice
+# STATUS — SigmaOS-SigmaOS-ionice
 
 ## Maturity
 

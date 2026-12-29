@@ -1,4 +1,4 @@
-# AGENTS.md — ionice
+# AGENTS.md — SigmaOS-ionice
 
 ## Build & Test
 
