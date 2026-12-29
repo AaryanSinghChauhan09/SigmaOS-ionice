@@ -61,7 +61,10 @@ fn bad_class_name_errors() {
     let o = ionice(&["-c", "bogus", "-p", &self_pid()]);
     assert_eq!(o.status.code(), Some(1));
     let err = String::from_utf8_lossy(&o.stderr);
-    assert!(err.contains("unknown scheduling class: 'bogus'"), "got: {err}");
+    assert!(
+        err.contains("unknown scheduling class: 'bogus'"),
+        "got: {err}"
+    );
     assert!(!err.contains("Try 'ionice"));
 }
 
