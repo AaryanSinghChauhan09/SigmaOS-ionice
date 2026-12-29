@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-ionice
+# SigmaOS-ionice
 
 `ionice` gets or sets the I/O scheduling class and priority of a
 process — a faithful port of util-linux `ionice(1)` (2.41 semantics).
