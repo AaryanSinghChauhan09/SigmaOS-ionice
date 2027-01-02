@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-ionice"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos-ionice" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/sigmaos_ionice" \
         "${STAGE}/usr/bin/sigmaos-ionice"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-ionice/copyright"
