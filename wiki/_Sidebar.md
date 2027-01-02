@@ -1,6 +1,7 @@
 ## SigmaOS-ionice
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-ionice — Development Plan
 - [ionice_Wiki](ionice_Wiki.md) — SigmaOS-ionice Component Wiki
 
 ## Fleet
